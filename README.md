@@ -118,3 +118,7 @@ Simülasyon ortamını kurmak için:
 *   **Proje Yürütücüsü:** Bahattin Yunus
 *   **Danışman:** [TBD: Danışman Unvan/Ad Soyad]
 *   **Üniversite:** [TBD: Üniversite Adı]
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
