@@ -124,22 +124,32 @@ Simülasyon ortamını kurmak için:
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
 
-<a href="https://github.com/ARAT-DYNAMICS">
-  <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING%20%26%20OPEN%20SOURCE-0B1F3A?style=for-the-badge" alt="Arat Dynamics" />
-</a>
+<h3>⌚ Neurolex: Akıllı Saat Tabanlı Erteleme ve Stres Yönetim Asistanı — SAĞLIK &amp; BİYOTEKNOLOJİ</h3>
 
-<br/><br/>
+<p>
+  <i>İnsan yaşamına ve biyoteknolojiye değer katan araştırma ve mühendislik çalışması.</i>
+</p>
 
-<img src="https://img.shields.io/badge/PROJECT%20FOCUS-SA%C4%9ELIK%20%26%20B%C4%B0YOTEKNOLOJ%C4%B0-163A5F?style=for-the-badge" alt="Project focus: SAĞLIK & BİYOTEKNOLOJİ" />
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-ARAT%20DYNAMICS-8B6F47?style=for-the-badge" alt="Open source by Arat Dynamics" />
+<p>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING-0B1F3A?style=for-the-badge" alt="Arat Dynamics Engineering" />
+  </a>
+  <a href="https://github.com/bahattinyunus/Neurolex#readme">
+    <img src="https://img.shields.io/badge/PROJECT%20FOCUS-SA%C4%9ELIK%20%26%20B%C4%B0YOTEKNOLOJ%C4%B0-C8102E?style=for-the-badge" alt="PROJECT FOCUS: SAĞLIK & BİYOTEKNOLOJİ" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-ARAT_DYNAMICS-1E293B?style=for-the-badge" alt="Open source by Arat Dynamics" />
+  </a>
+</p>
 
-<br/><br/>
+<p>
+  <strong>Building What Comes Next</strong><br/>
+  <sub>Tasarım &amp; Mühendislik: <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a></sub>
+</p>
 
-<sub><strong>BUILDING WHAT COMES NEXT</strong></sub><br/>
-<sub>Designed &amp; engineered by</sub><br/>
-<a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a>
-&nbsp;&middot;&nbsp;
-<strong>Bahattin Yunus ÇETİN</strong>
+<p>
+  <sub><a href="https://github.com/bahattinyunus/Neurolex#readme">↑ Başa Dön</a></sub>
+</p>
 
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
